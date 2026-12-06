@@ -1,7 +1,11 @@
 # EARTH IN FOCUS — 5 December 2026 (v5)
 
+[![make.fun · news-image-20261205](https://make.fun/badge/news-image-20261205.svg)](https://make.fun/bounty/news-image-20261205?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205)
+[![rank](https://make.fun/badge/news-image-20261205/Bibulliez/news-image-20261205/rank.svg)](https://make.fun/bounty/news-image-20261205/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205)
+[![reward](https://make.fun/badge/news-image-20261205/Bibulliez/news-image-20261205/reward.svg)](https://make.fun/bounty/news-image-20261205?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205)
+
 One image summing up the world's news of Saturday 5 December 2026,
-for the make.fun bounty "Sum up 5 December's world news in one image".
+for the [make.fun](https://make.fun/bounty/news-image-20261205) bounty "Sum up 5 December's world news in one image".
 
 ## v5 — what changed vs v4 (2026-12-06, after Bibul's review)
 
@@ -243,6 +247,7 @@ opening); they are labelled UPDATE, not NEW.
 - `README.md` — this file
 - `LICENSE` — MIT
 
-Not submitted. No GitHub repo created. Bibul must see the image
-and approve before anything is submitted. Bounty deadline:
+Submitted to the make.fun bounty "Sum up 5 December's world news in one image"
+(https://make.fun/bounty/news-image-20261205) from the public repo
+https://github.com/Bibulliez/news-image-20261205. Bounty deadline:
 Monday 7 December 2026, 07:00 WIB.
