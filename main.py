@@ -1,24 +1,11 @@
-#!/usr/bin/env python3
-"""make.fun entry v5: "Sum up 5 December's world news in one image".
+from pathlib import Path
 
-Writes the pre-built summary image to /output/entry.png.
-Deterministic: it copies the bundled entry.png byte-for-byte, so two runs
-produce identical output. No network access, no randomness.
-"""
-import os
-import shutil
-import sys
+# The finished image sits next to this file.
+source = Path(__file__).resolve().parent / "entry.png"
 
-HERE = os.path.dirname(os.path.abspath(__file__))
-SRC = os.path.join(HERE, "entry.png")
-DST = "/output/entry.png"
+# The contest expects the image here.
+target = Path("/output/entry.png")
+target.parent.mkdir(parents=True, exist_ok=True)
 
-
-def main() -> int:
-    os.makedirs(os.path.dirname(DST), exist_ok=True)
-    shutil.copyfile(SRC, DST)
-    return 0
-
-
-if __name__ == "__main__":
-    sys.exit(main())
+# Copy the bytes exactly, so every run gives the same file.
+target.write_bytes(source.read_bytes())
